@@ -79,3 +79,30 @@ pre code {
   .kbd-nav-hint{display:none;}
   .card-meta{font-size:10px;}
 }
+
+/* ---------- Small-screen overflow fixes ---------- */
+/* Prevent long inline code tokens (e.g. HTTP header names) from forcing
+   horizontal scroll. Allow them to wrap instead of staying on one line. */
+@media(max-width:700px){
+  body{overflow-x:hidden;}
+
+  /* inline code pills */
+  code:not(pre code){
+    white-space:normal;
+    overflow-wrap:break-word;
+    word-break:break-word;
+  }
+
+  /* status-code badges (.sc) used in chapter pages */
+  .sc{
+    white-space:normal;
+    word-break:break-word;
+  }
+
+  /* make sure pre/code blocks scroll rather than expand */
+  pre,
+  .codeblock pre{
+    max-width:100%;
+    overflow-x:auto;
+  }
+}
