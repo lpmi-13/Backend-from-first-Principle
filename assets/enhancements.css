@@ -84,8 +84,6 @@ pre code {
 /* Prevent long inline code tokens (e.g. HTTP header names) from forcing
    horizontal scroll. Allow them to wrap instead of staying on one line. */
 @media(max-width:700px){
-  body{overflow-x:hidden;}
-
   /* inline code pills */
   code:not(pre code){
     white-space:normal;
